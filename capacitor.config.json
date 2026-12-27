@@ -1,0 +1,7 @@
+
+{
+  "appId": "com.silentweather.app",
+  "appName": "Silent Weather",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
