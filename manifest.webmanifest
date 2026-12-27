@@ -1,0 +1,12 @@
+
+{
+  "name": "Silent Weather",
+  "short_name": "Silent Weather",
+  "description": "Your premium worldwide weather companion with current location weather and global city forecasts.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080f20",
+  "theme_color": "#080f20"
+}
